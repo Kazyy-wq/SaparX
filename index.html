@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SaparX — Дүниені бізбен бірге ашыңыз</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a class="nav-logo" href="#" onclick="navigate('home')">
+                <span class="logo-mark">✦</span> SaparX
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" onclick="navigate('home')" class="nav-link active" data-page="home">Басты бет</a></li>
+                <li><a href="#" onclick="navigate('tours')" class="nav-link" data-page="tours">Турлар</a></li>
+                <li><a href="#" onclick="navigate('about')" class="nav-link" data-page="about">Біз туралы</a></li>
+                <li><a href="#" onclick="navigate('contact')" class="nav-link" data-page="contact">Байланыс</a></li>
+                <li><a href="#" onclick="navigate('buy')" class="nav-link" data-page="buy">Тур сатып алу</a></li>
+                <li><a href="#" onclick="navigate('booking')" class="nav-cta">Брондау</a></li>
+            </ul>
+            <button class="burger" id="burger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+        </div>
+    </nav>
+
+    <!-- PAGES -->
+    <div id="app"></div>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="siteFooter">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="footer-logo"><span class="logo-mark">✦</span> SaparX</div>
+                <p>Қазақстаннан бүкіл әлемге — премиум туристік тәжірибе.</p>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/_stfu.bro/" target="_blank" class="social-btn">Instagram</a>
+                    <a href="https://t.me/letmestaywithu" target="_blank" class="social-btn">Telegram</a>
+                    <a href="https://wa.me/" target="_blank" class="social-btn">WhatsApp</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="#" onclick="navigate('home')">Басты бет</a></li>
+                    <li><a href="#" onclick="navigate('tours')">Барлық турлар</a></li>
+                    <li><a href="#" onclick="navigate('about')">Біз туралы</a></li>
+                    <li><a href="#" onclick="navigate('contact')">Байланыс</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Бағыттар</h4>
+                <ul>
+                    <li><a href="#">Еуропа турлары</a></li>
+                    <li><a href="#">Азия турлары</a></li>
+                    <li><a href="#">Таяу Шығыс</a></li>
+                    <li><a href="#">Қазақстан</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Байланыс</h4>
+                <ul>
+                    <li>📍 Қарағанды қаласы, Майқұдық </li>
+                    <li>📞 +7 (727) 300-00-00</li>
+                    <li>✉️ info@SaparX.kz</li>
+                </ul>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
